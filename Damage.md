@@ -1,0 +1,1 @@
+the damage of the viruses/malware's this guy makes is 1.9K. half of peoples computers were unfixable and they had to buy new one's.
